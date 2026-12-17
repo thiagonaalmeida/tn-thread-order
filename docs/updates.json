@@ -3,9 +3,9 @@
     "tn-thread-order@tncode.io": {
       "updates": [
         {
-          "version": "1.0.12",
-          "update_link": "https://github.com/thiagonaalmeida/tn-thread-order/releases/download/v1.0.12/tn-thread-order-1.0.12.xpi",
-          "update_hash": "sha256:b0891dc97792d75515ea7eb4231b4a9cf8ee655cc216f9a0cbaf9b353c3b0a3c",
+          "version": "1.0.13",
+          "update_link": "https://github.com/thiagonaalmeida/tn-thread-order/releases/download/v1.0.13/tn-thread-order-1.0.13.xpi",
+          "update_hash": "sha256:17feca4b3c03a89a9404e35db5728a33009f4b845b31e9f46ad87eab14d659b0",
           "applications": {
             "gecko": {
               "strict_min_version": "152.0"
