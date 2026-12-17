@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.0.13 - 2026-12-17
+
+### Fixed
+
+- Message commands now use Thunderbird’s interactive operations on Thunderbird 162 and later while keeping the earlier message-window API for older versions.
+- Archiving a message in a reordered thread now waits for completion before refreshing the list. Failed archive requests leave the original message in place. Thunderbird 163 displays its standard archive error messages.
+- Marking a message as junk from the context menu now uses the folder’s read command when required by Thunderbird and respects the setting to mark junk as read.
+
+### Compatibility
+
+- Thunderbird 152 or later. Each new Thunderbird version is reviewed during its beta; if it requires changes, a new TN Thread Order version is published.
+
+### Validation
+
+- Automated tests on Thunderbird 161.0, 162.0 and 163.0b4 with isolated profiles and local messages covered thread order, starred selection, copying, moving, deleting, archiving and marking junk.
+- Verified that archiving from the keyboard and deleting a message in an expanded thread acted on the displayed message. Compared read status after leaving grouped and saved search views with Thunderbird running without the extension.
+
 ## 1.0.12 - 2026-11-22
 
 ### Fixed
